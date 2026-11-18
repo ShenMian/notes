@@ -47,7 +47,7 @@ microG 是 GMS 的开源实现 (Apache 2.0), 主要特点可以参考[官方 Wik
 
 microG 并不能完全取代 GMS 的所有功能, 比如付费等. 因此无法支持 Google Play 商店.
 
-目前最理想的 Google Play 开源 (GPLv3) 替代品是 [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore). 开源从 F-Droid 的官方仓库或 IzzyOnDroid F-Droid 仓库下载. [代码仓库](https://gitlab.com/AuroraOSS/AuroraStore/-/releases)也提供了 APK 文件的下载.
+目前最理想的 Google Play 开源 (GPLv3) 替代品是 [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore). 可以从 F-Droid 的官方仓库或 IzzyOnDroid F-Droid 仓库下载. [代码仓库](https://gitlab.com/AuroraOSS/AuroraStore/-/releases)也提供了 APK 文件的下载.
 
 F-Droid 不是 Google Play 的替代品, 以 Element X 应用为例:
 
