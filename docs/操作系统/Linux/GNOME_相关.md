@@ -8,39 +8,22 @@ icon: simple/gnome
 
 **关键字**: HiDPI.
 
-!!! warning
-    该功能为**实验性功能**, 效果较差且存在严重的性能问题. 短期内不会解决.
+自 **GNOME 50** 起, 分数倍缩放已正式脱离实验性状态并默认启用, 可直接在 `Settings | Displays | Scale` 中选择分数倍缩放倍率.  
+同时 GTK 4.14+ 已通过 Wayland 的 `wp_fractional_scale_v1` 协议原生支持分数倍缩放, 大部分现代 GNOME 原生应用已不再需要通过超采样降采样渲染; 但部分旧版 GTK3 或 XWayland 应用仍可能出现模糊.
 
-!!! info
-    本文**不讨论 X11 的解决方案**, 如果依然在使用 X11, 建议尽快切换到 Wayland. 因为:
+对于仍在使用 **GNOME 49 及更早版本**的用户, 可按以下方式手动开启实验性分数倍缩放:
 
-    - GNOME 50 弃用 X11.
-    - KDE Plasma 6.8 弃用 X11.
+- **GNOME 47 – 49**:
 
-截至 GNOME 48.3, 分数倍缩放依然为实验性功能.  
-相比之下, KDE Plasma 对分数倍缩放 (Wayland 和 X11 应用) 已经有成熟和稳定的支持.
+    ```sh
+    gsettings set org.gnome.mutter experimental-features '["scale-monitor-framebuffer", "xwayland-native-scaling"]'
+    ```
 
-如果使用 **GNOME 47 及以上版本**, 可以通过下面命令启用实验性的分数倍缩放功能:
+- **GNOME 46 及以下版本**:
 
-```sh
-gsettings set org.gnome.mutter experimental-features '["scale-monitor-framebuffer", "xwayland-native-scaling"]'
-```
-
-然后在 `Settings | Displays | Scale` 里调整具体的缩放倍率.
-
-由于 GTK 不支持分数倍缩放, 因此这部分应用 (包括大部分 GNOME 原生应用) 将使用超采样来实现分数倍缩放.  
-这将导致下面问题:
-
-- 超采样通常被应用于抗锯齿, 因此应用的界面将变得模糊.
-- 需要先以更高的分辨率渲染, 因此会有非常巨大的性能开销. 部分实时渲染应用可能因为严重的性能问题, 而变得不可用.
-
-如果使用 **GNOME 46 及以下版本**, 可以通过下面命令启用实验性的分数倍缩放功能:
-
-```sh
-gsettings set org.gnome.mutter experimental-features "['scale-monitor-framebuffer']"
-```
-
-但更推荐的做法是更新到 GNOME 47 版本.
+    ```sh
+    gsettings set org.gnome.mutter experimental-features "['scale-monitor-framebuffer']"
+    ```
 
 禁用实验性特性:
 
@@ -87,6 +70,5 @@ xdg-mime query default inode/directory
 
 ## 参见
 
-- [GNOME Apps](https://wiki.gnome.org/Apps).
-- [GNOME Wiki](https://wiki.gnome.org/Home).
+- [GNOME Project Handbook](https://handbook.gnome.org/).
 - [GNOME 插件管理](https://extensions.gnome.org/): 安装插件后可以直接利用浏览器管理 GNOME 插件.
