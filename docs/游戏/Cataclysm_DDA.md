@@ -1,6 +1,6 @@
 # 大灾变: 黑暗之日
 
-**英文**: Cataclysm: Dark Days Ahead.
+**英文**: Cataclysm: Dark Days Ahead, CDDA.
 
 ![Screenshot](assets/Cataclysm_DDA/cabin.webp)
 

@@ -1,6 +1,6 @@
 # 断箭
 
-**英文**: Broken Arrow.  
+**英文**: Broken Arrow.
 
 ## 卡组
 

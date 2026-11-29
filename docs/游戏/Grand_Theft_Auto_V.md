@@ -1,6 +1,6 @@
 # 侠盗猎车手 5
 
-**英文**: Grand Theft Auto V.
+**英文**: Grand Theft Auto V, GTA 5.
 
 本文仅聚焦于**故事模式**, 线上模式 (GTA Online) 不在讨论范围.
 

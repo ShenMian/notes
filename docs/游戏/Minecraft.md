@@ -1,6 +1,6 @@
 # 我的世界
 
-**英文**: Minecraft.
+**英文**: Minecraft, MC.
 
 ![封面](assets/Minecraft/cover.webp){ width=30% style="display: block; margin: 0 auto" }  
 
